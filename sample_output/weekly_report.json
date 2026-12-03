@@ -1,0 +1,62 @@
+{
+  "rows_read": 40,
+  "valid_rows": 19,
+  "rejected_rows": 21,
+  "reason_counts": {
+    "MISSING_ID": 1,
+    "DUPLICATE_ID": 1,
+    "BAD_PATIENT_REF": 2,
+    "MISSING_DOCTOR": 1,
+    "UNKNOWN_DEPARTMENT": 2,
+    "BAD_DATE": 1,
+    "DATE_OUTSIDE_WEEK": 3,
+    "BAD_TIME": 3,
+    "OUTSIDE_HOURS": 2,
+    "BAD_DURATION": 2,
+    "UNKNOWN_STATUS": 2,
+    "BAD_FEE": 4,
+    "DOUBLE_BOOKING": 2
+  },
+  "appointments_per_date": {
+    "2025-03-02": 4,
+    "2025-03-03": 4,
+    "2025-03-04": 0,
+    "2025-03-05": 2,
+    "2025-03-06": 5,
+    "2025-03-07": 2,
+    "2025-03-08": 2
+  },
+  "appointments_per_doctor": {
+    "Hany Fouad": 5,
+    "Mona Saeed": 4,
+    "Omar Adel": 4,
+    "Sara Nabil": 4,
+    "Yasmin Kamal": 2
+  },
+  "appointments_per_status": {
+    "cancelled": 1,
+    "completed": 11,
+    "no_show": 4,
+    "scheduled": 3
+  },
+  "completed_revenue_egp": {
+    "cardiology": 4800.0,
+    "dental": 2650.5,
+    "general": 400.0,
+    "pediatrics": 500.0
+  },
+  "completed_revenue_total_egp": 8350.5,
+  "unique_patients": 18,
+  "busiest_date": {
+    "date": "2025-03-06",
+    "appointments": 5
+  },
+  "no_show_rate_percent": {
+    "Hany Fouad": 25.0,
+    "Mona Saeed": 0.0,
+    "Omar Adel": 33.3,
+    "Sara Nabil": 50.0,
+    "Yasmin Kamal": 0.0
+  },
+  "reconciled": true
+}

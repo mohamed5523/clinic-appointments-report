@@ -1,0 +1,60 @@
+ClinicCheck weekly report (2025-03-02 to 2025-03-08)
+
+Rows read: 40
+Valid rows: 19
+Rejected rows: 21
+Unique patients: 18
+Busiest date: 2025-03-06 (5 appointments)
+
+Rejection reasons:
+  MISSING_ID: 1
+  DUPLICATE_ID: 1
+  BAD_PATIENT_REF: 2
+  MISSING_DOCTOR: 1
+  UNKNOWN_DEPARTMENT: 2
+  BAD_DATE: 1
+  DATE_OUTSIDE_WEEK: 3
+  BAD_TIME: 3
+  OUTSIDE_HOURS: 2
+  BAD_DURATION: 2
+  UNKNOWN_STATUS: 2
+  BAD_FEE: 4
+  DOUBLE_BOOKING: 2
+
+Appointments per date:
+  2025-03-02: 4
+  2025-03-03: 4
+  2025-03-04: 0
+  2025-03-05: 2
+  2025-03-06: 5
+  2025-03-07: 2
+  2025-03-08: 2
+
+Appointments per doctor:
+  Hany Fouad: 5
+  Mona Saeed: 4
+  Omar Adel: 4
+  Sara Nabil: 4
+  Yasmin Kamal: 2
+
+Appointments per status:
+  cancelled: 1
+  completed: 11
+  no_show: 4
+  scheduled: 3
+
+Completed revenue (EGP):
+  cardiology: 4800.00
+  dental: 2650.50
+  general: 400.00
+  pediatrics: 500.00
+  total: 8350.50
+
+No-show rate per doctor:
+  Hany Fouad: 25.0%
+  Mona Saeed: 0.0%
+  Omar Adel: 33.3%
+  Sara Nabil: 50.0%
+  Yasmin Kamal: 0.0%
+
+Rows read 40 = valid 19 + rejected 21 (OK)
