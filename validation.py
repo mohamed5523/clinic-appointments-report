@@ -3,6 +3,7 @@
 Each rule function returns a list of reason codes: empty when the rule passes.
 """
 
+from loader import normalise_row
 from config import (
     CLOSING_TIME,
     DEPARTMENTS,
@@ -151,3 +152,35 @@ def find_problems(row, accepted_ids, booked_slots):
         + fee_problems(row["fee_egp"], row["status"])
         + booking_problems(row, booked_slots)
     )
+
+
+def convert_row(row):
+    """Return a valid row with duration as an int and fee as a float."""
+    clean_row = dict(row)
+    clean_row["duration_min"] = parse_duration(row["duration_min"])
+    clean_row["fee_egp"] = parse_fee(row["fee_egp"])
+    return clean_row
+
+
+def split_rows(loaded_rows):
+    """Validate the rows in file order and return (valid_rows, rejected_rows).
+
+    rejected_rows holds (line_number, appointment_id as it appeared, reason codes).
+    """
+    valid_rows = []
+    rejected_rows = []
+    accepted_ids = set()
+    booked_slots = set()
+
+    for line_number, raw_row in loaded_rows:
+        row = normalise_row(raw_row)
+        problems = find_problems(row, accepted_ids, booked_slots)
+        if problems:
+            rejected_rows.append((line_number, raw_row.get("appointment_id") or "", problems))
+            continue
+        valid_rows.append(convert_row(row))
+        accepted_ids.add(row["appointment_id"])
+        if row["status"] in SLOT_STATUSES:
+            booked_slots.add(slot_of(row))
+
+    return valid_rows, rejected_rows
