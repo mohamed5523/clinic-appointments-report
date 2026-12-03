@@ -14,6 +14,19 @@ def check_header(fieldnames):
         raise ValueError(f"Required columns missing: {', '.join(missing)}")
 
 
+def normalise_row(raw_row):
+    """Return a cleaned copy of a raw row; the raw row is not changed."""
+    row = {}
+    for column in REQUIRED_COLUMNS:
+        value = raw_row.get(column)
+        row[column] = value.strip() if isinstance(value, str) else ""
+
+    row["status"] = row["status"].lower()
+    row["department"] = row["department"].lower()
+    row["doctor"] = " ".join(row["doctor"].split()).title()
+    return row
+
+
 def load_rows(path):
     """Read the CSV and return a list of (line_number, raw_row) tuples.
 
