@@ -1,0 +1,15 @@
+appointment_id,patient_ref,doctor,department,date,time,duration_min,status,fee_egp
+A001,P001, hany  fouad ,Cardiology,2025-03-02,08:00,30 min, Completed ,"EGP 1,200"
+A002,P002,Hany Fouad,cardiology,2025-03-08,20:00,30,scheduled,800
+A003,P003,Mona Saeed,dental,2025-03-01,07:59,45,completed,350
+A004,P004,Mona Saeed,dental,2025-03-09,20:01,15,scheduled,300
+A005,P005,Mona Saeed,DENTAL,2025-02-30,10:00,30,done,300
+,PX12,,surgery,2025-03-04,9:30,20,completed,0
+A001,P006,Sara Nabil,general,2025-03-03,11:00,15,scheduled,200
+A005,P007,Omar Adel,general,2025-03-03,12:00,15,completed,200
+A009,P008,Hany Fouad,cardiology,2025-03-02,08:00,30,completed,900
+A010,P009,Sara Nabil,pediatrics,2025-03-04,10:00,30,cancelled,0
+A011,P010,Sara Nabil,pediatrics,2025-03-04,10:00,30,scheduled,250
+A012,P011,Mona Saeed,pediatrics,2025-03-05,14:00,30,completed,EGP 0
+A013,P001,Mona Saeed,dental,2025-03-06,15:00,45 min,completed,450.50
+A014,P012, mona   saeed ,dental,2025-03-07,16:30,30,No_Show,300

@@ -1,0 +1,41 @@
+appointment_id,patient_ref,doctor,department,date,time,duration_min,status,fee_egp
+C101,P001,hany fouad,Cardiology,2025-03-02,09:00,30 min,Completed,"EGP 1,200"
+C102,P002, Hany  Fouad ,cardiology,2025-03-02,09:30,30,scheduled,800
+C103,P003,Mona Saeed,dental,2025-03-02,10:00,45,completed,350.00
+C104,P004,mona saeed,DENTAL,2025-03-02,10:00,30,completed,400
+C105,P005,Sara Nabil,Pediatrics,2025-03-03,08:00,30,completed,250
+C106,P006,Sara Nabil,pediatrics,2025-03-03,08:30,15,no_show,250
+C107,P007,Omar Adel,general,2025-03-03,11:00,15,COMPLETED,egp 200
+C108,P008,Omar Adel,General ,03/03/2025,11:30,15,scheduled,200
+C109,P009,Yasmin Kamal,dental,2025-03-03,12:00,60,completed,"1,500.00"
+C110,P010,Yasmin Kamal,dental,2025-03-04,7:45,30,scheduled,300
+C111,P011,Hany Fouad,cardiology,2025-03-04,07:30,30,scheduled,900
+C112,,Hany Fouad,cardiology,2025-03-04,10:00,30,completed,900
+C113,P013,,general,2025-03-04,11:00,15,scheduled,200
+C114,P014,Omar Adel,radiology,2025-03-04,12:00,15,scheduled,200
+C115,P015,Sara Nabil,pediatrics,2025-03-04,13:00,20 min,completed,250
+C116,P016,Sara Nabil,pediatrics,2025-03-04,13:30,30,done,250
+C117,P017,Mona Saeed,dental,2025-03-05,09:00,30,completed,0
+C118,P018,Mona Saeed,dental,2025-03-05,09:30,30,cancelled,0
+C119,P019,Mona Saeed,dental,2025-03-05,09:30,30,scheduled,350
+C103,P020,Yasmin Kamal,dental,2025-03-05,10:00,45,scheduled,400
+,P021,Yasmin Kamal,dental,2025-03-05,10:30,30,scheduled,300
+C122,P022,Hany Fouad,cardiology,2025-03-06,14.30,30,scheduled,900
+C123,P023,Hany Fouad,cardiology,2025-03-06,15:00,60,completed,"EGP 2,400"
+C124,P024,Hany Fouad,cardiology,2025-03-06,15:30,30,no_show,900
+C125,P025,Omar Adel,general,2025-03-06,16:00,15,completed,200
+C126,P026,Omar Adel,general,2025-03-07,20:00,15,scheduled,200
+C127,P027,Omar Adel,general,2025-03-07,20:01,15,scheduled,200
+C128,P028,Sara Nabil,pediatrics,2025-03-08,10:00,30, No_Show ,250
+C129,P029,Sara Nabil,pediatrics,2025-03-09,10:00,30,scheduled,250
+C130,P030,Sara Nabil,pediatrics,2025-03-01,10:00,30,scheduled,250
+C131,P001,Yasmin Kamal,Dental,2025-03-08,11:00,45min,completed,450.50
+C132,P003,Mona Saeed,dental,2025-03-07,12:00,30,completed,-100
+C133,P005,Hany Fouad,cardiology,2025-02-29,09:00,30,scheduled,900
+C134,patient 34,Dr Unknown,surgery,2025-03-05,25:00,90,pending,free
+C135,P035,Yasmin Kamal,dental,2025-03-03,12:00,30,scheduled,300
+C136,P036,Sara Nabil,pediatrics,2025-03-06,09:00,30,completed,250
+C137,P037,Mona Saeed,dental,2025-03-06,09:00,30,completed,EGP 350
+C138,P038,Hany Fouad,cardiology,2025-03-07,08:00,30,completed,"1,200"
+C139,P039,Omar Adel,general,2025-03-02,13:00,15,no_show,200
+C140,P040,Omar Adel,general,2025-03-08,13:00,15,cancelled,
