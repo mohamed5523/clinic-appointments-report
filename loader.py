@@ -36,6 +36,9 @@ def load_rows(path):
     rows = []
     with open(path, encoding="utf-8-sig", newline="") as file:
         reader = csv.DictReader(file)
+        if reader.fieldnames:
+            # an export like "appointment_id, patient_ref" puts a space before each name
+            reader.fieldnames = [name.strip().lower() for name in reader.fieldnames]
         check_header(reader.fieldnames)
         for raw_row in reader:
             rows.append((reader.line_num, raw_row))
