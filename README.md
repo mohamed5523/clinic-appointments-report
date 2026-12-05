@@ -6,7 +6,7 @@ ClinicCheck is a command-line tool in pure Python (standard library only: csv, j
 
 ## Setup and run
 
-Python 3.12 (the ds-course environment), nothing to install. From the `clinic-appointments-report` folder:
+Python 3.12 (the ds-course environment), nothing to install. Activate the environment with `conda activate ds-course` (Miniforge Prompt on Windows, Terminal on macOS and Linux), then from the `clinic-appointments-report` folder:
 
 | | Windows | macOS / Linux |
 |---|---|---|
