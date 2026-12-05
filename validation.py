@@ -6,10 +6,14 @@ Each rule function returns a list of reason codes: empty when the rule passes.
 from loader import normalise_row
 from config import (
     CLOSING_TIME,
+    COMPLETED,
+    CURRENCY,
     DEPARTMENTS,
+    DURATION_SUFFIX,
     DURATIONS,
     MAX_DAYS,
     OPENING_TIME,
+    PATIENT_PREFIX,
     SLOT_STATUSES,
     STATUSES,
     WEEK_END,
@@ -33,7 +37,7 @@ def id_problems(appointment_id, accepted_ids):
 
 def patient_ref_problems(patient_ref):
     """Check that patient_ref is the letter P followed by digits, like P007."""
-    if patient_ref[:1] == "P" and is_digits(patient_ref[1:]):
+    if patient_ref[:1] == PATIENT_PREFIX and is_digits(patient_ref[1:]):
         return []
     return ["BAD_PATIENT_REF"]
 
@@ -88,8 +92,8 @@ def time_problems(time):
 def parse_duration(text):
     """Return the duration in minutes as an int, removing a trailing 'min' first."""
     text = text.lower()
-    if text.endswith("min"):
-        text = text[:-3]
+    if text.endswith(DURATION_SUFFIX):
+        text = text[:-len(DURATION_SUFFIX)]
     return int(text.strip())
 
 
@@ -109,7 +113,7 @@ def status_problems(status):
 
 def parse_fee(text):
     """Return the fee as a float after removing EGP (any case) and commas."""
-    return float(text.upper().replace("EGP", "").replace(",", "").strip())
+    return float(text.upper().replace(CURRENCY, "").replace(",", "").strip())
 
 
 def fee_problems(fee_text, status):
@@ -121,7 +125,7 @@ def fee_problems(fee_text, status):
     # written this way so 'nan' and 'inf' are rejected too
     if not 0 <= fee < float("inf"):
         return ["BAD_FEE"]
-    if status == "completed" and fee == 0:
+    if status == COMPLETED and fee == 0:
         return ["BAD_FEE"]
     return []
 

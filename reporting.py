@@ -1,6 +1,6 @@
 """Weekly report calculations. These functions only calculate, they never print."""
 
-from config import DEPARTMENTS, REASON_CODES, STATUSES, WEEK_DATES
+from config import COMPLETED, DEPARTMENTS, NO_SHOW, REASON_CODES, STATUSES, WEEK_DATES
 
 
 def count_by(rows, field):
@@ -30,7 +30,7 @@ def completed_revenue(valid_rows):
     """Return completed revenue per department and the total, rounded to 2 decimals."""
     revenue = {department: 0.0 for department in sorted(DEPARTMENTS)}
     for row in valid_rows:
-        if row["status"] == "completed":
+        if row["status"] == COMPLETED:
             revenue[row["department"]] = revenue[row["department"]] + row["fee_egp"]
     total = sum(revenue.values())
     revenue = {department: round(amount, 2) for department, amount in revenue.items()}
@@ -53,8 +53,8 @@ def no_show_rates(valid_rows):
     rates = {}
     for doctor in sorted({row["doctor"] for row in valid_rows}):
         statuses = [row["status"] for row in valid_rows if row["doctor"] == doctor]
-        no_show = statuses.count("no_show")
-        attended_or_missed = statuses.count("completed") + no_show
+        no_show = statuses.count(NO_SHOW)
+        attended_or_missed = statuses.count(COMPLETED) + no_show
         if attended_or_missed == 0:
             rates[doctor] = "n/a"
         else:

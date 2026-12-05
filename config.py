@@ -34,10 +34,16 @@ REQUIRED_COLUMNS = [
     "fee_egp",
 ]
 
+COMPLETED = "completed"
+NO_SHOW = "no_show"
 DEPARTMENTS = {"general", "dental", "pediatrics", "cardiology"}
-STATUSES = {"scheduled", "completed", "cancelled", "no_show"}
-SLOT_STATUSES = {"scheduled", "completed"}
+STATUSES = {"scheduled", COMPLETED, "cancelled", NO_SHOW}
+SLOT_STATUSES = {"scheduled", COMPLETED}
 DURATIONS = {15, 30, 45, 60}
+
+PATIENT_PREFIX = "P"
+DURATION_SUFFIX = "min"
+CURRENCY = "EGP"
 
 # February allows 29 because the rule only checks the format, not leap years
 MAX_DAYS = {1: 31, 2: 29, 3: 31, 4: 30, 5: 31, 6: 30, 7: 31, 8: 31, 9: 30, 10: 31, 11: 30, 12: 31}
